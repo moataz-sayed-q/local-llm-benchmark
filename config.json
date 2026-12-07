@@ -1,0 +1,15 @@
+{
+  "base_url": "http://localhost:1235/v1",
+  "repeats": 3,
+  "max_token_tests": [
+    100,
+    500,
+    2000
+  ],
+  "temperature": 0.0,
+  "request_timeout_seconds": 600,
+  "connect_timeout_seconds": 15,
+  "warmup_max_tokens": 50,
+  "results_dir": "results",
+  "prompt": "Explain a practical software engineering concept clearly. Include a definition, how it works, a practical example, and common mistakes or limitations. Be technically accurate."
+}
